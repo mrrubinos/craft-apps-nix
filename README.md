@@ -12,11 +12,11 @@ The flake builds each app from source for `x86_64-linux` and `aarch64-linux`.
 | `figcraft` | 0.18.1 | [FigCraft](https://github.com/storytold/figcraft), interface design and prototypes |
 | `filmcraft` | 0.20.1 | [FilmCraft](https://github.com/storytold/filmcraft), video editing |
 | `gridcraft` | 0.19.1 | [GridCraft](https://github.com/storytold/gridcraft), workbooks and charts |
-| `lightcraft` | 0.21.0 | [LightCraft](https://github.com/storytold/lightcraft), photo library and raw development |
+| `lightcraft` | 0.21.1 | [LightCraft](https://github.com/storytold/lightcraft), photo library and raw development |
 | `pdfcraft` | 0.21.1 | [PdfCraft](https://github.com/storytold/pdfcraft), a PDF workbench |
-| `photocraft` | 0.23.0 | [PhotoCraft](https://github.com/storytold/photocraft), photos and layered PSD files |
+| `photocraft` | 0.23.1 | [PhotoCraft](https://github.com/storytold/photocraft), photos and layered PSD files |
 | `soundcraft` | 0.20.1 | [SoundCraft](https://github.com/storytold/soundcraft), audio and MIDI recording and mixing |
-| `vectorcraft` | 0.24.0 | [VectorCraft](https://github.com/storytold/vectorcraft), vector illustration |
+| `vectorcraft` | 0.24.1 | [VectorCraft](https://github.com/storytold/vectorcraft), vector illustration |
 | `wordcraft` | 0.18.1 | [WordCraft](https://github.com/storytold/wordcraft), documents and Word files |
 
 Each package contains:

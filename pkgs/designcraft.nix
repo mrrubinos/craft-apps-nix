@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "designcraft";
-  version = "0.20.1";
-  hash = "sha256-rsQfF66CymQ46Ty+RG76A46d6mD8HcMHCOH9EE6sog4=";
-  cargoHash = "sha256-BmlQ/G1pBW34W13sTz8jPi/kbzrtB5ZcTyrNOXgpidE=";
+  version = "0.21.1";
+  hash = "sha256-3uAGBkGuzy0MXbgX22fyTQoJjnBamxfX6dBD9xJ/b2Q=";
+  cargoHash = "sha256-Ywce1EXWn9xMJSLpjoouWIdVOKR//yHye4GLJc0ZvXU=";
   description = "Lay out magazines, books and print documents";
 
   craftFonts = fetchFromGitHub {

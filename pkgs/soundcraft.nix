@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "soundcraft";
-  version = "0.20.1";
-  hash = "sha256-Qew1WjgKWQ58OPZrhHVZRlKkj7u1EjwP9fgEOjKwfkw=";
-  cargoHash = "sha256-rZzO2+VoVp/1nE/fHQ8hqsu7sFEVQX1AFMsPUOjRIK8=";
+  version = "0.21.0";
+  hash = "sha256-B37KlWekM/jwxJFb6OWqb+iIIi37ANT//vjyQY5kFBM=";
+  cargoHash = "sha256-zTDU/FU3BtH/ofgT+N6RBDuGNx+jeZG2GMoiKQ+JkBU=";
   description = "Record, edit and mix audio and MIDI";
 
   buildInputs = [ alsa-lib ];

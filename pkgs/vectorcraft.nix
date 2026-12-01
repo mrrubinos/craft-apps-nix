@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "vectorcraft";
-  version = "0.25.0";
-  hash = "sha256-r61Rgn2H4fUXcd7npHCypAf3Z0LNoxEAPNmpP6f6gzM=";
-  cargoHash = "sha256-pFHsj4/gaDau0fEPfZ0IfCo/panIMjLM6frirpweSkc=";
+  version = "0.25.1";
+  hash = "sha256-Vv6DQ9sTsjU/U0a1eGi/utv/A/EWh/NqFJkBaj5Kjy0=";
+  cargoHash = "sha256-nUSotCsISjmmqETcFMBTMiELymQA4ZR/06iSUKi30Zw=";
   description = "Draw and edit vector illustrations, SVG and PDF";
 
   craftFonts = fetchFromGitHub {

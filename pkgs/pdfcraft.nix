@@ -29,9 +29,9 @@ let
 in
 mkCraftApp {
   pname = "pdfcraft";
-  version = "0.23.0";
-  hash = "sha256-C94VWIgdomQXq5kUxhBwd2l+DFKcMWZeqm2+41RtAVo=";
-  cargoHash = "sha256-dnMmJ9VHPpo2nGcmTacZwOfsRFfqygum9Zi3B0+J8vY=";
+  version = "0.23.1";
+  hash = "sha256-2Qkuzall+VKonPWw3joFYtlVq/eri5hFhgS+avOeoPc=";
+  cargoHash = "sha256-Lv0SSPqxq0lJE3zb0JCQKz1hSjnSThdxZnkqb54fO04=";
   description = "PDF workbench: read, organize, combine, split and secure PDFs";
 
   craftFonts = fetchFromGitHub {

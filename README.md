@@ -17,7 +17,7 @@ The flake builds each app from source for `x86_64-linux` and `aarch64-linux`.
 | `photocraft` | 0.23.1 | [PhotoCraft](https://github.com/storytold/photocraft), photos and layered PSD files |
 | `soundcraft` | 0.21.0 | [SoundCraft](https://github.com/storytold/soundcraft), audio and MIDI recording and mixing |
 | `vectorcraft` | 0.25.2 | [VectorCraft](https://github.com/storytold/vectorcraft), vector illustration |
-| `wordcraft` | 0.19.1 | [WordCraft](https://github.com/storytold/wordcraft), documents and Word files |
+| `wordcraft` | 0.20.0 | [WordCraft](https://github.com/storytold/wordcraft), documents and Word files |
 
 Each package contains:
 

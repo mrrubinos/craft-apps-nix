@@ -63,7 +63,7 @@ rustPlatform.buildRustPackage {
       hash = cargoHash;
     }).overrideAttrs
       {
-        # cargo metadata rejects a whole git workspace when one edition 2024 member sets default-features = false on a workspace dependency.
+        # cargo metadata rejects an edition 2024 workspace member with default-features = false, and create-vendor drops the ../../src that harfbuzz-subset-sys compiles.
         buildCommand = ''
           mkdir staging
           ln -s "$vendorStaging"/* staging/
@@ -71,6 +71,11 @@ rustPlatform.buildRustPackage {
             rm staging/git
             cp -r --no-preserve=mode "$vendorStaging/git" staging/git
             find staging/git -name Cargo.toml -exec sed -i -E 's/(workspace = true), default-features = false/\1/' {} +
+            for crate in staging/git/*/rust/harfbuzz-subset-sys; do
+              [ -d "$crate" ] || continue
+              cp -r "$crate/../../src" "$crate/harfbuzz-src"
+              sed -i 's|\.\./\.\./src|harfbuzz-src|g' "$crate/build.rs"
+            done
           fi
           fetch-cargo-vendor-util create-vendor "$PWD/staging" "$out"
         '';

@@ -5,15 +5,15 @@
 
 mkCraftApp {
   pname = "vectorcraft";
-  version = "0.25.2";
-  hash = "sha256-ghy/ws5FbLHHXQVSOygEvDLVjsHgy4co0nhirJjmElE=";
-  cargoHash = "sha256-BcFnqi6aqCiwZtjcWg84yYv53OpMQiCjquxAdq5Lylc=";
+  version = "0.25.3";
+  hash = "sha256-8tuO9rGVCdVUFtCr0u1x/NREXoJxoNjN6HcrtuZbues=";
+  cargoHash = "sha256-WsTk2z40xWDPWxd0X/oDmUnqBd/qy/n+xvy6N7GCIFY=";
   description = "Draw and edit vector illustrations, SVG and PDF";
 
   craftFonts = fetchFromGitHub {
     owner = "storytold";
     repo = "craft-fonts";
-    rev = "b076417b5880bd4154bd22f00695b1d28c6bea83";
-    hash = "sha256-jZ3VBAJDofB6RvsS7GGV5lLT4xiShIjpz5XHBCD2oUc=";
+    rev = "16bbfc3d451fad51971ca3f2a28c1e69e279b67c";
+    hash = "sha256-bbcpqXxIXlxDBBzYVA+jksKAliTrJxQvZVClhtxboA0=";
   };
 }

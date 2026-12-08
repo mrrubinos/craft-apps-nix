@@ -6,9 +6,9 @@
 
 mkCraftApp {
   pname = "filmcraft";
-  version = "0.21.0";
-  hash = "sha256-bcvDxOik8E+SOW2+N94RTl+mh/ewDGC3iJRTXiBi39g=";
-  cargoHash = "sha256-LCZBFSMsuiRbRRuBXGk8cx9AiovlnCZZ08CtvxDzX8A=";
+  version = "0.21.1";
+  hash = "sha256-cim0WQ84/2qYfCwxuq9BxA2UfxqJ3VIp1DaMgMvqpO0=";
+  cargoHash = "sha256-Zh9mWINHTHz6mJzuexMMIILpEuECc15XtiEsiUzJwJk=";
   description = "Edit video, color and sound";
 
   craftFonts = fetchFromGitHub {

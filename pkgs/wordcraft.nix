@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "wordcraft";
-  version = "0.20.2";
-  hash = "sha256-PqwRU/OWkIuonCTt8viE9OtkVBHwy7zgHF9c0FYWtJQ=";
-  cargoHash = "sha256-Ju87zmAIyHa6GgP5WjEXKUWtCWr5O2gsoa8kXHc4syg=";
+  version = "0.21.0";
+  hash = "sha256-Qos4vrmK4DX8ZWrdjS/Y64/DbUxWjj3WgOE62qlUkg8=";
+  cargoHash = "sha256-a58tG5ymz3kNeEwjGXchuc43pWskIN+MD/ToOCoy9Rw=";
   description = "Write and design documents; open and save Word files";
 
   craftFonts = fetchFromGitHub {

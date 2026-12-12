@@ -14,10 +14,10 @@ The flake builds each app from source for `x86_64-linux` and `aarch64-linux`.
 | `gridcraft` | 0.20.0 | [GridCraft](https://github.com/storytold/gridcraft), workbooks and charts |
 | `lightcraft` | 0.22.0 | [LightCraft](https://github.com/storytold/lightcraft), photo library and raw development |
 | `pdfcraft` | 0.23.2 | [PdfCraft](https://github.com/storytold/pdfcraft), a PDF workbench |
-| `photocraft` | 0.24.3 | [PhotoCraft](https://github.com/storytold/photocraft), photos and layered PSD files |
+| `photocraft` | 0.24.6 | [PhotoCraft](https://github.com/storytold/photocraft), photos and layered PSD files |
 | `soundcraft` | 0.21.0 | [SoundCraft](https://github.com/storytold/soundcraft), audio and MIDI recording and mixing |
 | `vectorcraft` | 0.25.3 | [VectorCraft](https://github.com/storytold/vectorcraft), vector illustration |
-| `wordcraft` | 0.20.2 | [WordCraft](https://github.com/storytold/wordcraft), documents and Word files |
+| `wordcraft` | 0.21.0 | [WordCraft](https://github.com/storytold/wordcraft), documents and Word files |
 
 Each package contains:
 

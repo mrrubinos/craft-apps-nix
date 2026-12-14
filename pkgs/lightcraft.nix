@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "lightcraft";
-  version = "0.22.0";
-  hash = "sha256-EKbSyyRlafkuAh2SUV91ig26sazj9ymUM5huyELT45c=";
-  cargoHash = "sha256-0VAJdRwrIEl5gF0jEaNfz9A9wJwMXql2odjP/o5tYLw=";
+  version = "0.23.0";
+  hash = "sha256-t3JjVrEufqZF9JA65rF0I6CELhwwYL6SP7ARTQBAoA8=";
+  cargoHash = "sha256-nDKNJpIQdz40G7mQfOI882uRqiIMxG88hhoAhAiZ9Jk=";
   description = "Organise photos and develop raw files, non-destructively";
 
   craftFonts = fetchFromGitHub {

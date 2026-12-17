@@ -5,9 +5,9 @@
 
 mkCraftApp {
   pname = "cadcraft";
-  version = "0.21.0";
-  hash = "sha256-oFhz8D+FfKvoA81yuICfjnWFrDSBV5M+a66Yd46nKZ0=";
-  cargoHash = "sha256-6DbzfpydH+dEGHaVZqQECLyzS+8D6Ek3mSFbXnJxDAc=";
+  version = "0.22.1";
+  hash = "sha256-as+iHeRFatRhauENua1B1KdbAM5zuHl7VZCTyVTuvTc=";
+  cargoHash = "sha256-xhPRfnTotIh/qBxocF7esI5D7Rcv+9EhzJnYS7Iyyeo=";
   description = "Draft, dimension and plot 2D drawings";
 
   craftFonts = fetchFromGitHub {
